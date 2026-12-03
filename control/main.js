@@ -4,4 +4,4 @@ $( function() {
 
   function myFunction() {
   document.getElementById("body").style.backgroundImage = "url(lightning.gif)";
-}
+  }
