@@ -5,3 +5,15 @@
 img {
     max-width:100%;
 }
+
+body {
+    margin: 80px;
+    font-family: arial;
+    line-height: 20px;
+}
+
+.container {
+    /* background-color: aquamarine; */
+    display:block;
+    width: 50%;
+}
